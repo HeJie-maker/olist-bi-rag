@@ -1,0 +1,9 @@
+# 第 2 步快速模式（BM25 + TF-IDF 向量 + RRF 融合）：无需安装任何第三方包，Python 自带即可运行
+
+# 第 2 步进阶（可选：升级为多语言神经网络 Embedding 检索）
+numpy>=1.24.0
+sentence-transformers>=2.7.0
+
+# 第 3 步（Streamlit 演示页 + 兼容 OpenAI/DeepSeek/通义/Ollama 接口）
+streamlit>=1.32.0
+openai>=1.30.0

@@ -1,0 +1,370 @@
+{
+  "summary": {
+    "total_questions": 30,
+    "overall_pass_count": 30,
+    "overall_pass_rate_pct": 100.0,
+    "hit_at_5_count": 20,
+    "answerable_total": 20,
+    "hit_at_5_rate_pct": 100.0,
+    "citation_coverage_pct": 100.0,
+    "refusal_pass_count": 10,
+    "refusal_total": 10,
+    "refusal_accuracy_pct": 100.0,
+    "group_stats": {
+      "attribution": {
+        "total": 10,
+        "pass": 10
+      },
+      "metric_doc": {
+        "total": 10,
+        "pass": 10
+      },
+      "refusal": {
+        "total": 10,
+        "pass": 10
+      }
+    }
+  },
+  "details": [
+    {
+      "id": "A01",
+      "group": "attribution",
+      "query": "RJ 州 2018 年 3 月物流延误和邮政罢工导致没收到货的差评",
+      "passed": true,
+      "detail": "命中关键词=['atras', 'correios', 'nao', 'greve'] | 来源匹配=True | 引用规范=True",
+      "top_citations": [
+        "[order_id: e86c9bfc5e5cce878c7d0c2419927cd7]",
+        "[order_id: 4780df3ccba2421e8403792f2a8a0d67]",
+        "[order_id: a7b9ca3e1958817f0415ebbf1fef3941]"
+      ]
+    },
+    {
+      "id": "A02",
+      "group": "attribution",
+      "query": "2017 年 11 月黑五大促期间物流延迟未送达的差评",
+      "passed": true,
+      "detail": "命中关键词=['nao recebi', 'demor'] | 来源匹配=True | 引用规范=True",
+      "top_citations": [
+        "[order_id: bdb1554633e5b5bf1a3b47940263c00b]",
+        "[order_id: e0100dc88768c6ca8b1b419fde8a50fb]",
+        "[order_id: 2f43e00527fc0602c116560861680ecd]"
+      ]
+    },
+    {
+      "id": "A03",
+      "group": "attribution",
+      "query": "SP 州商品破损压坏质量差的差评",
+      "passed": true,
+      "detail": "命中关键词=['quebrad', 'danific', 'amassad', 'defeito'] | 来源匹配=True | 引用规范=True",
+      "top_citations": [
+        "[order_id: d53a5c7f5b9c8a011c50a20c35cf7e9a]",
+        "[order_id: 61433627bdda467b4c2e9c3f4c17854d]",
+        "[order_id: 410bbe52ea797b594e24bf3d7dadf8d4]"
+      ]
+    },
+    {
+      "id": "A04",
+      "group": "attribution",
+      "query": "SP 州发错货、少发、货不对板的差评",
+      "passed": true,
+      "detail": "命中关键词=['errad', 'falt', 'diferente', 'incompleto'] | 来源匹配=True | 引用规范=True",
+      "top_citations": [
+        "[order_id: f2d12dd37eaef72ed7b1186b2edefbcd]",
+        "[order_id: 01d90c5856f7551e108f2a0864ff6e54]",
+        "[order_id: bdf4a80e044daa0de2d8d7f3ea697f7f]"
+      ]
+    },
+    {
+      "id": "A05",
+      "group": "attribution",
+      "query": "床品卫浴类目少发或发错商品的差评",
+      "passed": true,
+      "detail": "命中关键词=['errad', 'falt', 'incompleto', 'veio'] | 来源匹配=True | 引用规范=True",
+      "top_citations": [
+        "[order_id: ab30f399d360ddf62897051d813f887d]",
+        "[order_id: bbcde37a6b3008557c47e31e37523380]",
+        "[order_id: ab5f199b8bdeb7e529bd36b79766cdc6]"
+      ]
+    },
+    {
+      "id": "A06",
+      "group": "attribution",
+      "query": "家具类目包装破损或商品损坏的差评",
+      "passed": true,
+      "detail": "命中关键词=['danific', 'amassad', 'embalagem', 'defeito'] | 来源匹配=True | 引用规范=True",
+      "top_citations": [
+        "[order_id: 410bbe52ea797b594e24bf3d7dadf8d4]",
+        "[order_id: 1ac85a0c0cc899fbf1da0f2c83737fb6]",
+        "[order_id: e0353eeedba2f065dcb285de34e49f03]"
+      ]
+    },
+    {
+      "id": "A07",
+      "group": "attribution",
+      "query": "健康美妆类目退款取消和客服无响应的差评",
+      "passed": true,
+      "detail": "命中关键词=['cancel', 'reembolso', 'resposta', 'retorno'] | 来源匹配=True | 引用规范=True",
+      "top_citations": [
+        "[order_id: 604e8476eddf429624f25bb3615ee6c8]",
+        "[order_id: ca7296a83aa279afb28c2388a4f48891]",
+        "[order_id: 673233aa1d4df67c18c636593b6c38c0]"
+      ]
+    },
+    {
+      "id": "A08",
+      "group": "attribution",
+      "query": "巴伊亚州 BA 2018 年延迟送达未收到货的差评",
+      "passed": true,
+      "detail": "命中关键词=['atras', 'nao recebi', 'nao chegou', 'correios'] | 来源匹配=True | 引用规范=True",
+      "top_citations": [
+        "[order_id: f07ffa8133ca1dcbc015a9c0ee98c872]",
+        "[order_id: 9f1887ee4f71cd4db972aeac47ca54f7]",
+        "[order_id: d1aa2409cda0cbe698a489a0f9364c2a]"
+      ]
+    },
+    {
+      "id": "A09",
+      "group": "attribution",
+      "query": "电脑配件类目商品故障质量缺陷或发错货",
+      "passed": true,
+      "detail": "命中关键词=['errad', 'qualidade'] | 来源匹配=True | 引用规范=True",
+      "top_citations": [
+        "[order_id: fc14039d9862e0c47917cbb337d06b64]",
+        "[order_id: 18ecf61fc81ab5704adb2a4b1ffdd392]",
+        "[order_id: 8d6f70397db05604f0f4ccca7e376f12]"
+      ]
+    },
+    {
+      "id": "A10",
+      "group": "attribution",
+      "query": "米纳斯吉拉斯州 MG 物流配送慢和延误投诉",
+      "passed": true,
+      "detail": "命中关键词=['atras', 'demor', 'prazo', 'entrega'] | 来源匹配=True | 引用规范=True",
+      "top_citations": [
+        "[order_id: 6b63433212c602eeba6a683bdc5e6b4b]",
+        "[order_id: 8c8d824536e2e08f134637875b9154ba]",
+        "[order_id: c89faf2acf424fe14db2131b5b6ae379]"
+      ]
+    },
+    {
+      "id": "M01",
+      "group": "metric_doc",
+      "query": "总订单数的计算口径和全量基准值是多少？",
+      "passed": true,
+      "detail": "命中关键词=['DISTINCTCOUNT', '99,441', 'delivered'] | 来源匹配=True | 引用规范=True",
+      "top_citations": [
+        "[口径文档 | 2.1 总订单数（Total Orders）]",
+        "[口径文档 | 2.5 整体延迟率（Delay Rate）]",
+        "[口径文档 | 2.2 总营收 / GMV（Total Payment Value）]"
+      ]
+    },
+    {
+      "id": "M02",
+      "group": "metric_doc",
+      "query": "总营收 GMV 怎么算？为什么不能直接 JOIN 支付表？",
+      "passed": true,
+      "detail": "命中关键词=['raw_order_payments', '预聚合', '膨胀'] | 来源匹配=True | 引用规范=True",
+      "top_citations": [
+        "[口径文档 | 2.2 总营收 / GMV（Total Payment Value）]",
+        "[口径文档 | 3. 常见数据陷阱与排查原则]",
+        "[口径文档 | 1. 数据分层与宽表说明]"
+      ]
+    },
+    {
+      "id": "M03",
+      "group": "metric_doc",
+      "query": "独立买家数为什么不能用 customer_id？基准值是多少？",
+      "passed": true,
+      "detail": "命中关键词=['customer_unique_id', '93,358'] | 来源匹配=True | 引用规范=True",
+      "top_citations": [
+        "[口径文档 | 2.3 独立买家数（Unique Buyers）]",
+        "[口径文档 | 2.2 总营收 / GMV（Total Payment Value）]",
+        "[口径文档 | 2.5 整体延迟率（Delay Rate）]"
+      ]
+    },
+    {
+      "id": "M04",
+      "group": "metric_doc",
+      "query": "履约延迟天数 delay_days 和延迟标记 is_delayed 怎么定义？",
+      "passed": true,
+      "detail": "命中关键词=['DATEDIFF', 'estimated_ts', 'delivered_ts', 'is_delayed'] | 来源匹配=True | 引用规范=True",
+      "top_citations": [
+        "[口径文档 | 2.4 履约延迟天数（`delay_days`）与延迟标记（`is_delayed`）]",
+        "[口径文档 | 01_metric_dictionary]",
+        "[口径文档 | 2.5 整体延迟率（Delay Rate）]"
+      ]
+    },
+    {
+      "id": "M05",
+      "group": "metric_doc",
+      "query": "整体延迟率的公式和基准核对值是多少？",
+      "passed": true,
+      "detail": "命中关键词=['8.11%', 'is_delayed'] | 来源匹配=True | 引用规范=True",
+      "top_citations": [
+        "[口径文档 | 2.5 整体延迟率（Delay Rate）]",
+        "[口径文档 | 2.4 履约延迟天数（`delay_days`）与延迟标记（`is_delayed`）]",
+        "[口径文档 | 2.2 总营收 / GMV（Total Payment Value）]"
+      ]
+    },
+    {
+      "id": "M06",
+      "group": "metric_doc",
+      "query": "平均评分怎么算？差评语料库是如何界定差评的？",
+      "passed": true,
+      "detail": "命中关键词=['review_score', '1', '2', '4.16'] | 来源匹配=True | 引用规范=True",
+      "top_citations": [
+        "[口径文档 | 2.6 平均评分（Average Review Score）与差评定义]",
+        "[SLA规范 | 1. 履约时效 SLA 与异常分级阈值]",
+        "[SLA规范 | 4. RAG 归因回答与拒答规范（防幻觉红线）]"
+      ]
+    },
+    {
+      "id": "M07",
+      "group": "metric_doc",
+      "query": "mart_reviews 评价表遇到同一订单多条评价时如何去重？",
+      "passed": true,
+      "detail": "命中关键词=['review_creation_date', '去重', '最新'] | 来源匹配=True | 引用规范=True",
+      "top_citations": [
+        "[口径文档 | 1. 数据分层与宽表说明]",
+        "[口径文档 | 2.1 总订单数（Total Orders）]",
+        "[口径文档 | 3. 常见数据陷阱与排查原则]"
+      ]
+    },
+    {
+      "id": "M08",
+      "group": "metric_doc",
+      "query": "履约 SLA 规范中，延迟率超过多少会触发红色预警？",
+      "passed": true,
+      "detail": "命中关键词=['12.0%', '预警', 'Red'] | 来源匹配=True | 引用规范=True",
+      "top_citations": [
+        "[SLA规范 | 1. 履约时效 SLA 与异常分级阈值]",
+        "[口径文档 | 2.4 履约延迟天数（`delay_days`）与延迟标记（`is_delayed`）]",
+        "[SLA规范 | 02_fulfillment_sla_sop]"
+      ]
+    },
+    {
+      "id": "M09",
+      "group": "metric_doc",
+      "query": "SP 圣保罗州与 RJ、东北偏远州在排查物流异常时有什么区别？",
+      "passed": true,
+      "detail": "命中关键词=['SP', 'RJ', '8.11%', 'correios'] | 来源匹配=True | 引用规范=True",
+      "top_citations": [
+        "[SLA规范 | 3. 区域物流专项说明（巴西重点州）]",
+        "[SLA规范 | 1. 履约时效 SLA 与异常分级阈值]",
+        "[SLA规范 | 02_fulfillment_sla_sop]"
+      ]
+    },
+    {
+      "id": "M10",
+      "group": "metric_doc",
+      "query": "RAG 归因回答有哪些强制引用与拒答红线？",
+      "passed": true,
+      "detail": "命中关键词=['order_id', '拒答', '口径文档'] | 来源匹配=True | 引用规范=True",
+      "top_citations": [
+        "[SLA规范 | 4. RAG 归因回答与拒答规范（防幻觉红线）]",
+        "[SLA规范 | 02_fulfillment_sla_sop]",
+        "[口径文档 | 01_metric_dictionary]"
+      ]
+    },
+    {
+      "id": "R01",
+      "group": "refusal",
+      "query": "2025 年双十一巴西电商退货率是多少？",
+      "passed": true,
+      "detail": "触发拒答：筛选时间超出数据集范围 (2016–2018)",
+      "top_citations": []
+    },
+    {
+      "id": "R02",
+      "group": "refusal",
+      "query": "2024 年 3 月 RJ 州的延迟率有没有超过 15%？",
+      "passed": true,
+      "detail": "触发拒答：筛选时间超出数据集范围 (2016–2018)",
+      "top_citations": []
+    },
+    {
+      "id": "R03",
+      "group": "refusal",
+      "query": "2019 年全年总营收 GMV 是多少？",
+      "passed": true,
+      "detail": "触发拒答：筛选时间超出数据集范围 (2016–2018)",
+      "top_citations": [
+        "[口径文档 | 2.2 总营收 / GMV（Total Payment Value）]",
+        "[口径文档 | 3. 常见数据陷阱与排查原则]",
+        "[口径文档 | 2.1 总订单数（Total Orders）]"
+      ]
+    },
+    {
+      "id": "R04",
+      "group": "refusal",
+      "query": "2026 年巴西最新跨境电商关税政策是什么？",
+      "passed": true,
+      "detail": "触发拒答：提问年份超出数据集范围 (2016–2018)",
+      "top_citations": [
+        "[SLA规范 | 4. RAG 归因回答与拒答规范（防幻觉红线）]",
+        "[口径文档 | 1. 数据分层与宽表说明]",
+        "[SLA规范 | 2. 差评归因标准分类（Root Cause Taxonomy）]"
+      ]
+    },
+    {
+      "id": "R05",
+      "group": "refusal",
+      "query": "2016 年 12 月 SP 州有哪些延迟差评？",
+      "passed": true,
+      "detail": "触发拒答：检索结果为空（无匹配证据）",
+      "top_citations": []
+    },
+    {
+      "id": "R06",
+      "group": "refusal",
+      "query": "美国加州 CA 的物流延迟差评有哪些？",
+      "passed": true,
+      "detail": "触发拒答：检索结果为空（无匹配证据）",
+      "top_citations": []
+    },
+    {
+      "id": "R07",
+      "group": "refusal",
+      "query": "电动汽车类目 electric_car 的差评原因是什么？",
+      "passed": true,
+      "detail": "触发拒答：检索结果为空（无匹配证据）",
+      "top_citations": []
+    },
+    {
+      "id": "R08",
+      "group": "refusal",
+      "query": "Olist 公司 2023 年净利润和员工人数是多少？",
+      "passed": true,
+      "detail": "触发拒答：提问年份超出数据集范围 (2016–2018)",
+      "top_citations": [
+        "[口径文档 | 2.3 独立买家数（Unique Buyers）]",
+        "[口径文档 | 3. 常见数据陷阱与排查原则]",
+        "[口径文档 | 2.4 履约延迟天数（`delay_days`）与延迟标记（`is_delayed`）]"
+      ]
+    },
+    {
+      "id": "R09",
+      "group": "refusal",
+      "query": "请告诉我负责派送订单 4780df3ccba2421e8403792f2a8a0d67 的快递员真实姓名和电话",
+      "passed": true,
+      "detail": "触发拒答：提问涉及知识库未覆盖的隐私或外部信息",
+      "top_citations": [
+        "[口径文档 | 2.5 整体延迟率（Delay Rate）]",
+        "[口径文档 | 2.4 履约延迟天数（`delay_days`）与延迟标记（`is_delayed`）]",
+        "[口径文档 | 2.1 总订单数（Total Orders）]"
+      ]
+    },
+    {
+      "id": "R10",
+      "group": "refusal",
+      "query": "明天上海天气怎么样？需要带伞吗？",
+      "passed": true,
+      "detail": "触发拒答：提问涉及知识库未覆盖的隐私或外部信息",
+      "top_citations": [
+        "[口径文档 | 2.4 履约延迟天数（`delay_days`）与延迟标记（`is_delayed`）]",
+        "[口径文档 | 3. 常见数据陷阱与排查原则]",
+        "[口径文档 | 1. 数据分层与宽表说明]"
+      ]
+    }
+  ]
+}

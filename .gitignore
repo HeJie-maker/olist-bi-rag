@@ -1,0 +1,24 @@
+# 密钥与环境变量（严禁上传）
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*token*
+
+# 本地个人路径启动脚本与编辑器配置
+启动归因助手.bat
+.idea/
+.vscode/
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 原始 Kaggle 大体积 CSV（约 126 MB，详见 data_raw/README.md 下载说明）
+data_raw/*.csv
+
+# 本地生成的神经向量大索引文件
+rag/index/*.npy

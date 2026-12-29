@@ -1,0 +1,31 @@
+// ============================================================================
+// 文件：03_powerbi_dax_measures.dax
+// 说明：Power BI 看板核心 DAX 度量值（统一简体命名）
+// 模型关系：
+//   - mart_orders[order_id] 1:1 (双向) mart_reviews[order_id]
+//   - mart_order_items[order_id] *:1 (单向) mart_orders[order_id]
+// ============================================================================
+
+总订单数 =
+DISTINCTCOUNT(mart_orders[order_id])
+
+总营收_GMV =
+SUM(mart_orders[total_payment_value])
+
+// 格式设置：百分比，保留 2 位小数
+延迟率 =
+DIVIDE(
+    CALCULATE(
+        COUNTROWS(mart_orders),
+        mart_orders[order_status] = "delivered",
+        mart_orders[is_delayed] = 1
+    ),
+    CALCULATE(
+        COUNTROWS(mart_orders),
+        mart_orders[order_status] = "delivered"
+    ),
+    0
+)
+
+平均评分 =
+AVERAGE(mart_reviews[review_score])
